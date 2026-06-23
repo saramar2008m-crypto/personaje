@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SULY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de carga -->
+    <div id="loader">
+        <div class="bows">
+            <span>🎀</span>
+            <span>🎀</span>
+            <span>🎀</span>
+        </div>
+        <h1>SULY</h1>
+    </div>
+
+    <!-- Página principal -->
+    <header>
+        <div class="logo">
+            SULY 🎀
+        </div>
+
+        <nav>
+            <a href="#investigacion">Investigación</a>
+            <a href="#brief">Brief</a>
+            <a href="#conceptografico">Concepto Gráfico</a>
+            <a href="#idea">Idea</a>
+            <a href="#mockup">Mockup</a>
+            <a href="#wireframe">Wireframe</a>
+            <a href="#prototipo">Prototipo</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="investigacion">
+            <h2>Investigación</h2>
+            <div class="content-container">
+                <iframe src="REFERENTES1. (1).pdf"></iframe>
+            </div>
+        </section>
+
+        <section id="brief">
+            <h2>Brief</h2>
+            <div class="content-container">
+                <iframe src="BRIEF1...pdf"></iframe>
+            </div>
+        </section>
+
+        <section id="conceptografico">
+            <h2>Concepto Gráfico</h2>
+            <div class="content-container">
+                <iframe src="Concepto gráfico.1pdf.pdf"></iframe>
+            </div>
+        </section>
+
+        <section id="idea">
+            <h2>Idea</h2>
+            <div class="content-container">
+                <img src="idea.jpg" alt="Idea">
+            </div>
+        </section>
+
+        <section id="mockup">
+            <h2>Mockup</h2>
+            <div class="content-container">
+                <iframe src="mockup1.pdf"></iframe>
+            </div>
+        </section>
+
+        <section id="wireframe">
+            <h2>Wireframe</h2>
+            <div class="content-container">
+                <iframe src="wireframe1.pdf"></iframe>
+            </div>
+        </section>
+
+        <section id="prototipo">
+            <h2>Prototipo</h2>
+            <div class="content-container">
+                <img src="prototipo.png" alt="Prototipo">
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const loader = document.getElementById('loader');
+
+        loader.addEventListener('click', () => {
+            loader.style.opacity = '0';
+            loader.style.pointerEvents = 'none';
+
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 500);
+        });
+    </script>
+
+</body>
+
+</html>
